@@ -37,7 +37,6 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 
 ## Runtime Guardrails & Governance SDKs
 
-- [Agent Governance SDK (`agent-gov-sdk`)](https://github.com/jitu028/agent-gov-sdk) — Sub-2ms in-process Python runtime guardrails, session taint tracking, HMAC-signed HITL approvals, and Cedar/OPA policy control plane for ADK, LangGraph, and MCP.
 - [Guardrails AI](https://github.com/guardrails-ai/guardrails) — Python framework for adding structural, type, and semantic validators to LLM inputs and outputs.
 - [LLM Guard](https://github.com/protectai/llm-guard) — Security toolkit for scanning prompts and responses for PII, toxicity, prompt injection, and sensitive data leakage.
 - [NVIDIA NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) — Programmable toolkit for adding topical, safety, and dialog rails to LLM-based conversational and agentic systems.
