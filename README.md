@@ -2,7 +2,7 @@
 
 > A curated, community-driven list of open-source frameworks, policy engines, identity standards, runtime guardrails, evaluation tools, and compliance resources for **governing autonomous and multi-agent AI systems in production**.
 
-Contributions are warmly welcome! Please read the [Contribution Guidelines](CONTRIBUTING.md) or [submit a resource via Issue/PR](../../issues/new?template=add-resource.yml).
+Contributions are warmly welcome! Please read the [Contribution Guidelines](CONTRIBUTING.md) or [submit a resource via Issue/PR](https://github.com/jitu028/awesome-agentic-ai-governance/issues/new?template=add-resource.yml).
 
 ---
 
