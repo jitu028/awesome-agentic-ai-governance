@@ -38,8 +38,11 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 ## Runtime Guardrails & Governance SDKs
 
 - [Guardrails AI](https://github.com/guardrails-ai/guardrails) — Python framework for adding structural, type, and semantic validators to LLM inputs and outputs.
+- [hermes-agent](https://github.com/NousResearch/hermes-agent) — The agent that grows with you
 - [LLM Guard](https://github.com/protectai/llm-guard) — Security toolkit for scanning prompts and responses for PII, toxicity, prompt injection, and sensitive data leakage.
 - [NVIDIA NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) — Programmable toolkit for adding topical, safety, and dialog rails to LLM-based conversational and agentic systems.
+- [openclaw](https://github.com/openclaw/openclaw) — The AI that really does things. Any OS. Any Platform. The lobster way. 🦞
+- [rea](https://github.com/morluto/rea) — Reverse engineer anything with agents, from app behavior down to native binaries.
 
 ## Agent Evaluation & Reliability
 
@@ -59,6 +62,7 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 ## Observability, Tracing & Audit
 
 - [Helicone](https://github.com/Helicone/helicone) — Open-source LLM observability gateway for request logging, latency tracking, caching, and cost attribution.
+- [impeccable](https://github.com/pbakaus/impeccable) — The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
 - [Langfuse](https://github.com/langfuse/langfuse) — Open-source LLM engineering platform for agent traces, prompt management, cost analytics, and evaluation datasets.
 - [OpenLLMetry](https://github.com/traceloop/openllmetry) — OpenTelemetry-based instrumentation for tracing LLM calls, vector DBs, and multi-agent frameworks.
 - [OpenTelemetry](https://github.com/open-telemetry/opentelemetry-python) — Vendor-neutral observability standard for distributed tracing, metrics, and audit telemetry.
