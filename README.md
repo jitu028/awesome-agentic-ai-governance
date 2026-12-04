@@ -39,16 +39,20 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 
 - [Guardrails AI](https://github.com/guardrails-ai/guardrails) — Python framework for adding structural, type, and semantic validators to LLM inputs and outputs.
 - [hermes-agent](https://github.com/NousResearch/hermes-agent) — The agent that grows with you
+- [hyperframes](https://github.com/heygen-com/hyperframes) — Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTM
 - [LLM Guard](https://github.com/protectai/llm-guard) — Security toolkit for scanning prompts and responses for PII, toxicity, prompt injection, and sensitive data leakage.
 - [NVIDIA NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) — Programmable toolkit for adding topical, safety, and dialog rails to LLM-based conversational and agentic systems.
 - [openclaw](https://github.com/openclaw/openclaw) — The AI that really does things. Any OS. Any Platform. The lobster way. 🦞
 - [rea](https://github.com/morluto/rea) — Reverse engineer anything with agents, from app behavior down to native binaries.
+- [t3code](https://github.com/pingdotgg/t3code) — The best way to control Claude Code, Codex and more from any computer or phone
 
 ## Agent Evaluation & Reliability
 
 - [Arize Phoenix](https://github.com/Arize-ai/phoenix) — Open-source AI observability and evaluation platform for tracing, dataset curation, and LLM-as-a-judge scoring.
 - [DeepEval](https://github.com/confident-ai/deepeval) — Open-source LLM evaluation framework for unit-testing RAG faithfulness, tool-use correctness, and agent trajectories.
 - [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai) — UK AI Safety Institute's open-source framework for evaluating model capabilities, agentic tasks, and safety benchmarks.
+- [litellm](https://github.com/BerriAI/litellm) — The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, l
+- [posthog](https://github.com/PostHog/posthog) — :hedgehog: PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session re
 - [Promptfoo](https://github.com/promptfoo/promptfoo) — CLI and library for testing prompts, RAG pipelines, and red-teaming agents in CI/CD.
 - [Ragas](https://github.com/explodinggradients/ragas) — Evaluation framework for measuring Retrieval-Augmented Generation (RAG) context precision, recall, and groundedness.
 - [TruLens](https://github.com/truera/trulens) — Evaluation and tracking library for measuring groundedness, relevance, and feedback functions across LLM apps.
