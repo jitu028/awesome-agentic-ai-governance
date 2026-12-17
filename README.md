@@ -43,12 +43,15 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 - [hermes-agent](https://github.com/NousResearch/hermes-agent) — The agent that grows with you
 - [hyperframes](https://github.com/heygen-com/hyperframes) — Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTM
 - [LLM Guard](https://github.com/protectai/llm-guard) — Security toolkit for scanning prompts and responses for PII, toxicity, prompt injection, and sensitive data leakage.
+- [n8n](https://github.com/n8n-io/n8n) — Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integ
 - [NVIDIA NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) — Programmable toolkit for adding topical, safety, and dialog rails to LLM-based conversational and agentic systems.
 - [openclaw](https://github.com/openclaw/openclaw) — The AI that really does things. Any OS. Any Platform. The lobster way. 🦞
+- [OpenViking](https://github.com/volcengine/OpenViking) — Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.
 - [paperclip](https://github.com/paperclipai/paperclip) — The open-source app everyone uses to manage agents at work
 - [pi](https://github.com/earendil-works/pi) — AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
 - [rea](https://github.com/morluto/rea) — Reverse engineer anything with agents, from app behavior down to native binaries.
 - [t3code](https://github.com/pingdotgg/t3code) — The best way to control Claude Code, Codex and more from any computer or phone
+- [unsloth](https://github.com/unslothai/unsloth) — Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
 
 ## Agent Evaluation & Reliability
 
@@ -56,6 +59,7 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 - [DeepEval](https://github.com/confident-ai/deepeval) — Open-source LLM evaluation framework for unit-testing RAG faithfulness, tool-use correctness, and agent trajectories.
 - [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai) — UK AI Safety Institute's open-source framework for evaluating model capabilities, agentic tasks, and safety benchmarks.
 - [litellm](https://github.com/BerriAI/litellm) — The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, l
+- [mlflow](https://github.com/mlflow/mlflow) — The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and 
 - [Promptfoo](https://github.com/promptfoo/promptfoo) — CLI and library for testing prompts, RAG pipelines, and red-teaming agents in CI/CD.
 - [Ragas](https://github.com/explodinggradients/ragas) — Evaluation framework for measuring Retrieval-Augmented Generation (RAG) context precision, recall, and groundedness.
 - [TruLens](https://github.com/truera/trulens) — Evaluation and tracking library for measuring groundedness, relevance, and feedback functions across LLM apps.
