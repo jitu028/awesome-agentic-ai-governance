@@ -37,6 +37,8 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 
 ## Runtime Guardrails & Governance SDKs
 
+- [autoclip](https://github.com/zhouxiaoka/autoclip) — AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程
+- [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) — AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own inf
 - [claude-mem](https://github.com/thedotmack/claude-mem) — Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects
 - [ClickHouse](https://github.com/ClickHouse/ClickHouse) — ClickHouse® is a real-time analytics database management system
 - [gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) — God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealisti
@@ -47,6 +49,8 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 - [n8n](https://github.com/n8n-io/n8n) — Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integ
 - [nocobase](https://github.com/nocobase/nocobase) — NocoBase is the open-source platform for building, running, and evolving business systems with AI. Agents write the code and do the work, No
 - [NVIDIA NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) — Programmable toolkit for adding topical, safety, and dialog rails to LLM-based conversational and agentic systems.
+- [openbot](https://github.com/openbot-hub/openbot) — OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.
+- [OpenBot](https://github.com/CopilotKit/OpenBot) — The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any mode
 - [openclaw](https://github.com/openclaw/openclaw) — The AI that really does things. Any OS. Any Platform. The lobster way. 🦞
 - [OpenViking](https://github.com/volcengine/OpenViking) — Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.
 - [paperclip](https://github.com/paperclipai/paperclip) — The open-source app everyone uses to manage agents at work
