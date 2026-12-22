@@ -34,6 +34,7 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 - [Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa) — General-purpose policy engine (`Rego`) for enforcing unified authorization and compliance rules across Kubernetes, APIs, and AI gateways.
 - [Permify](https://github.com/Permify/permify) — Open-source authorization service for building fine-grained RBAC and ReBAC access control.
 - [SPIFFE / SPIRE](https://github.com/spiffe/spire) — Production workload identity framework for issuing cryptographic SVIDs to non-human agents and microservices.
+- [ZAL (ZeroLog Agent Language)](https://github.com/ZerologCH/zal) — Early-stage statically typed agent language and VM enforcing compile-time capability policies, nested budgets, sealed secret tracking, and append-only JSONL journaling (BSL 1.1 source-available, converts to Apache 2.0 after 4 years).
 
 ## Runtime Guardrails & Governance SDKs
 
