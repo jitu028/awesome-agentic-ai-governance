@@ -43,6 +43,7 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 - [bytebase](https://github.com/bytebase/bytebase) — Database governance built for humans and agents — controlling changes and access across every major database.
 - [claude-mem](https://github.com/thedotmack/claude-mem) — Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects
 - [ClickHouse](https://github.com/ClickHouse/ClickHouse) — ClickHouse® is a real-time analytics database management system
+- [deepagents](https://github.com/langchain-ai/deepagents) — The batteries-included agent harness.
 - [gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) — God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealisti
 - [Guardrails AI](https://github.com/guardrails-ai/guardrails) — Python framework for adding structural, type, and semantic validators to LLM inputs and outputs.
 - [hermes-agent](https://github.com/NousResearch/hermes-agent) — The agent that grows with you
@@ -60,6 +61,7 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 - [pi](https://github.com/earendil-works/pi) — AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
 - [ray](https://github.com/ray-project/ray) — Ray is an AI compute engine. Ray consists of a core distributed runtime and a set of AI Libraries for accelerating ML workloads.
 - [rea](https://github.com/morluto/rea) — Reverse engineer anything with agents, from app behavior down to native binaries.
+- [semantica](https://github.com/semantica-agi/semantica) — Graph-Native Semantic Layer for Trustworthy Enterprise AI
 - [t3code](https://github.com/pingdotgg/t3code) — The best way to control Claude Code, Codex and more from any computer or phone
 - [unsloth](https://github.com/unslothai/unsloth) — Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
 
@@ -79,6 +81,7 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 
 ## Data Lineage, Grounding & Privacy
 
+- [anarlog](https://github.com/fastrepl/anarlog) — Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
 - [Marquez](https://github.com/MarquezProject/marquez) — Open-source metadata service for collecting, aggregating, and visualizing OpenLineage data provenance.
 - [Microsoft Presidio](https://github.com/microsoft/presidio) — Context-aware PII detection, anonymization, and redaction SDK for text and structured payloads.
 - [OpenLineage](https://github.com/OpenLineage/OpenLineage) — Open standard for metadata and lineage collection across data and AI pipelines.
@@ -89,6 +92,7 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 - [impeccable](https://github.com/pbakaus/impeccable) — The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
 - [Langfuse](https://github.com/langfuse/langfuse) — Open-source LLM engineering platform for agent traces, prompt management, cost analytics, and evaluation datasets.
 - [NeoMundi Evidence Gateway](https://github.com/neomundi-io/neomundi-evidence-gateway) — Open-source verifier for signed AI evidence archives with documented integrity checks and a public conformance corpus.
+- [netdata](https://github.com/netdata/netdata) — Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE
 - [OpenLLMetry](https://github.com/traceloop/openllmetry) — OpenTelemetry-based instrumentation for tracing LLM calls, vector DBs, and multi-agent frameworks.
 - [OpenTelemetry](https://github.com/open-telemetry/opentelemetry-python) — Vendor-neutral observability standard for distributed tracing, metrics, and audit telemetry.
 - [worldmonitor](https://github.com/koala73/worldmonitor) — Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, 
