@@ -39,12 +39,14 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 
 - [autoclip](https://github.com/zhouxiaoka/autoclip) — AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程
 - [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) — AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own inf
+- [bytebase](https://github.com/bytebase/bytebase) — Database governance built for humans and agents — controlling changes and access across every major database.
 - [claude-mem](https://github.com/thedotmack/claude-mem) — Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects
 - [ClickHouse](https://github.com/ClickHouse/ClickHouse) — ClickHouse® is a real-time analytics database management system
 - [gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) — God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealisti
 - [Guardrails AI](https://github.com/guardrails-ai/guardrails) — Python framework for adding structural, type, and semantic validators to LLM inputs and outputs.
 - [hermes-agent](https://github.com/NousResearch/hermes-agent) — The agent that grows with you
 - [hyperframes](https://github.com/heygen-com/hyperframes) — Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTM
+- [infisical](https://github.com/Infisical/infisical) — Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
 - [LLM Guard](https://github.com/protectai/llm-guard) — Security toolkit for scanning prompts and responses for PII, toxicity, prompt injection, and sensitive data leakage.
 - [n8n](https://github.com/n8n-io/n8n) — Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integ
 - [nocobase](https://github.com/nocobase/nocobase) — NocoBase is the open-source platform for building, running, and evolving business systems with AI. Agents write the code and do the work, No
@@ -55,6 +57,7 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 - [OpenViking](https://github.com/volcengine/OpenViking) — Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.
 - [paperclip](https://github.com/paperclipai/paperclip) — The open-source app everyone uses to manage agents at work
 - [pi](https://github.com/earendil-works/pi) — AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
+- [ray](https://github.com/ray-project/ray) — Ray is an AI compute engine. Ray consists of a core distributed runtime and a set of AI Libraries for accelerating ML workloads.
 - [rea](https://github.com/morluto/rea) — Reverse engineer anything with agents, from app behavior down to native binaries.
 - [t3code](https://github.com/pingdotgg/t3code) — The best way to control Claude Code, Codex and more from any computer or phone
 - [unsloth](https://github.com/unslothai/unsloth) — Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
@@ -71,6 +74,7 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 - [Promptfoo](https://github.com/promptfoo/promptfoo) — CLI and library for testing prompts, RAG pipelines, and red-teaming agents in CI/CD.
 - [Ragas](https://github.com/explodinggradients/ragas) — Evaluation framework for measuring Retrieval-Augmented Generation (RAG) context precision, recall, and groundedness.
 - [TruLens](https://github.com/truera/trulens) — Evaluation and tracking library for measuring groundedness, relevance, and feedback functions across LLM apps.
+- [windmill](https://github.com/windmill-labs/windmill) — Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and T
 
 ## Data Lineage, Grounding & Privacy
 
