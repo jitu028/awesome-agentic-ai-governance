@@ -87,6 +87,7 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 - [Helicone](https://github.com/Helicone/helicone) — Open-source LLM observability gateway for request logging, latency tracking, caching, and cost attribution.
 - [impeccable](https://github.com/pbakaus/impeccable) — The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
 - [Langfuse](https://github.com/langfuse/langfuse) — Open-source LLM engineering platform for agent traces, prompt management, cost analytics, and evaluation datasets.
+- [NeoMundi Evidence Gateway](https://github.com/neomundi-io/neomundi-evidence-gateway) — Open-source verifier for signed AI evidence archives with documented integrity checks and a public conformance corpus.
 - [OpenLLMetry](https://github.com/traceloop/openllmetry) — OpenTelemetry-based instrumentation for tracing LLM calls, vector DBs, and multi-agent frameworks.
 - [OpenTelemetry](https://github.com/open-telemetry/opentelemetry-python) — Vendor-neutral observability standard for distributed tracing, metrics, and audit telemetry.
 - [worldmonitor](https://github.com/koala73/worldmonitor) — Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, 
