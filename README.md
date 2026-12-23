@@ -30,6 +30,7 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 ## Agent Identity & Policy-as-Code
 
 - [Cedar Policy](https://github.com/cedar-policy/cedar) — Expressive, fast, and analyzable policy-as-code language (originally by AWS) for fine-grained authorization of agent tool calls.
+- [composio](https://github.com/ComposioHQ/composio) — The integration layer for AI agents, with 2,500+ toolkits, managed authentication, tool search, and sandboxed execution.
 - [OpenFGA](https://github.com/openfga/openfga) — High-performance relationship-based authorization (Zanzibar-inspired) for modeling user, tenant, and agent permissions.
 - [Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa) — General-purpose policy engine (`Rego`) for enforcing unified authorization and compliance rules across Kubernetes, APIs, and AI gateways.
 - [Permify](https://github.com/Permify/permify) — Open-source authorization service for building fine-grained RBAC and ReBAC access control.
@@ -44,6 +45,7 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 - [claude-mem](https://github.com/thedotmack/claude-mem) — Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects
 - [ClickHouse](https://github.com/ClickHouse/ClickHouse) — ClickHouse® is a real-time analytics database management system
 - [deepagents](https://github.com/langchain-ai/deepagents) — The batteries-included agent harness.
+- [dify](https://github.com/langgenius/dify) — Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-ho
 - [gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) — God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealisti
 - [Guardrails AI](https://github.com/guardrails-ai/guardrails) — Python framework for adding structural, type, and semantic validators to LLM inputs and outputs.
 - [hermes-agent](https://github.com/NousResearch/hermes-agent) — The agent that grows with you
@@ -53,12 +55,14 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 - [n8n](https://github.com/n8n-io/n8n) — Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integ
 - [nocobase](https://github.com/nocobase/nocobase) — NocoBase is the open-source platform for building, running, and evolving business systems with AI. Agents write the code and do the work, No
 - [NVIDIA NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) — Programmable toolkit for adding topical, safety, and dialog rails to LLM-based conversational and agentic systems.
+- [omnigent](https://github.com/omnigent-ai/omnigent) — Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harness
 - [openbot](https://github.com/openbot-hub/openbot) — OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.
 - [OpenBot](https://github.com/CopilotKit/OpenBot) — The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any mode
 - [openclaw](https://github.com/openclaw/openclaw) — The AI that really does things. Any OS. Any Platform. The lobster way. 🦞
 - [OpenViking](https://github.com/volcengine/OpenViking) — Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.
 - [paperclip](https://github.com/paperclipai/paperclip) — The open-source app everyone uses to manage agents at work
 - [pi](https://github.com/earendil-works/pi) — AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
+- [qwen-code](https://github.com/QwenLM/qwen-code) — Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) 
 - [ray](https://github.com/ray-project/ray) — Ray is an AI compute engine. Ray consists of a core distributed runtime and a set of AI Libraries for accelerating ML workloads.
 - [rea](https://github.com/morluto/rea) — Reverse engineer anything with agents, from app behavior down to native binaries.
 - [semantica](https://github.com/semantica-agi/semantica) — Graph-Native Semantic Layer for Trustworthy Enterprise AI
