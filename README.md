@@ -39,6 +39,7 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 
 ## Runtime Guardrails & Governance SDKs
 
+- [alma](https://github.com/yetone/alma) — AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
 - [ArcReel](https://github.com/ArcReel/ArcReel) — Agent 驱动的开源 AI 视频创作工作台：将小说、剧本、商品素材或一句灵感转化为角色一致、过程可控、可继续编辑的视频与剪映草稿 - Agent-driven, open-source AI video creation workspace
 - [autoclip](https://github.com/zhouxiaoka/autoclip) — AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程
 - [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) — AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own inf
@@ -77,6 +78,7 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 - [Arize Phoenix](https://github.com/Arize-ai/phoenix) — Open-source AI observability and evaluation platform for tracing, dataset curation, and LLM-as-a-judge scoring.
 - [Decepticon](https://github.com/BitterSecurity/Decepticon) — Autonomous Hacking Agent for Red Team
 - [DeepEval](https://github.com/confident-ai/deepeval) — Open-source LLM evaluation framework for unit-testing RAG faithfulness, tool-use correctness, and agent trajectories.
+- [future-agi](https://github.com/future-agi/future-agi) — Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Dat
 - [goose](https://github.com/aaif-goose/goose) — an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM
 - [iFixAi](https://github.com/ifixai-ai/iFixAi) — Independent Auditing of AI Agents. Run by human or the agent itself, to answer the most crucial question in the AI Agent Economy. Is the age
 - [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai) — UK AI Safety Institute's open-source framework for evaluating model capabilities, agentic tasks, and safety benchmarks.
@@ -96,9 +98,11 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 
 ## Observability, Tracing & Audit
 
+- [bifrost](https://github.com/maximhq/bifrost) — Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for 10,000
 - [Helicone](https://github.com/Helicone/helicone) — Open-source LLM observability gateway for request logging, latency tracking, caching, and cost attribution.
 - [impeccable](https://github.com/pbakaus/impeccable) — The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
 - [Langfuse](https://github.com/langfuse/langfuse) — Open-source LLM engineering platform for agent traces, prompt management, cost analytics, and evaluation datasets.
+- [lean-ctx](https://github.com/yvgude/lean-ctx) — LeanCTX is the Context Gateway for AI Systems. Select task-relevant context, apply supported controls, connect local knowledge and inspect r
 - [NeoMundi Evidence Gateway](https://github.com/neomundi-io/neomundi-evidence-gateway) — Open-source verifier for signed AI evidence archives with documented integrity checks and a public conformance corpus.
 - [netdata](https://github.com/netdata/netdata) — Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE
 - [OpenLLMetry](https://github.com/traceloop/openllmetry) — OpenTelemetry-based instrumentation for tracing LLM calls, vector DBs, and multi-agent frameworks.
