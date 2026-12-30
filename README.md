@@ -110,6 +110,7 @@ cd awesome-agentic-ai-governance/blueprints
 - [LiteLLM](https://github.com/BerriAI/litellm) - Open-source AI gateway to call 100+ LLM APIs in OpenAI format with virtual keys, spend budgets, rate limits, and guardrails.
 - [LLM Guard](https://github.com/protectai/llm-guard) - Security toolkit for scanning prompts and responses for PII, toxicity, prompt injection, and sensitive data leakage.
 - [NVIDIA NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) - Programmable toolkit for adding topical, safety, and dialog rails to LLM-based conversational and agentic systems.
+- [ODAP Gateway](https://github.com/open-data-agent-platform/odap-gateway) - Checks delegated requests for read-only aggregates against the approved metric version and records the query outcome for offline verification.
 - [OpenViking](https://github.com/volcengine/OpenViking) - Context database for AI agents unifying agent memory, knowledge RAG, and skill governance.
 - [Semantica](https://github.com/semantica-agi/semantica) - Graph-native semantic layer for trustworthy, verifiable enterprise AI.
 
