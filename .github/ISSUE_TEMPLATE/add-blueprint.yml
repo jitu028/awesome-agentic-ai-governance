@@ -1,0 +1,33 @@
+name: Contribute a Governance Blueprint
+description: Propose or submit a reusable policy-as-code template, guardrail config, or compliance checklist for blueprints/.
+title: "[Blueprint]: "
+labels: ["enhancement", "blueprint", "good first issue"]
+body:
+  - type: input
+    id: blueprint_name
+    attributes:
+      label: Blueprint Name
+      placeholder: e.g. Guardrails AI PII + Prompt Injection Config
+    validations:
+      required: true
+  - type: input
+    id: stack
+    attributes:
+      label: Policy Engine / Framework / Standard
+      placeholder: e.g. OPA, Cedar, Guardrails AI, EU AI Act
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What Governance Problem Does It Solve?
+      description: Describe the risk, guardrail, or compliance control this blueprint enforces.
+    validations:
+      required: true
+  - type: textarea
+    id: quickstart
+    attributes:
+      label: 60-Second Quickstart / Verification
+      description: How can a developer test or apply this blueprint locally?
+    validations:
+      required: false
