@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🔐 Awesome Agentic AI Security (Sister Repo)
+    url: https://github.com/jitu028/awesome-agentic-ai-security
+    about: Looking for red-teaming, sandboxing, or prompt injection defense? Check out our sister repository.
+  - name: 📖 Contribution Guidelines
+    url: https://github.com/jitu028/awesome-agentic-ai-governance/blob/main/CONTRIBUTING.md
+    about: Read our formatting, quality, and blueprint guidelines before submitting a PR.

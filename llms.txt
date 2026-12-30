@@ -1,0 +1,19 @@
+# Awesome Agentic AI Governance
+
+> Curated directory and starter blueprints for governing autonomous and multi-agent AI systems in production.
+
+## Quick Links
+- Main Directory: README.md
+- Contribution Guidelines: CONTRIBUTING.md
+- OPA Tool-Call Policy Blueprint: blueprints/opa-agent-tool-policy/policy.rego
+- Cedar MCP Authorization Blueprint: blueprints/cedar-mcp-authz/policy.cedar
+- Pre-Production Readiness Checklist: blueprints/agent-readiness-checklist/README.md
+- Coding Agent Guardrails (AGENTS.md): blueprints/agent-coding-guardrails/AGENTS.md
+
+## Categories
+1. Standards, Regulations & Frameworks (EU AI Act, ISO/IEC 42001, NIST AI RMF, OWASP, EAGF)
+2. Agent Identity & Policy-as-Code (OPA, Cedar, OpenFGA, SPIFFE/SPIRE, Infisical)
+3. Runtime Guardrails & Governance SDKs (NeMo Guardrails, LLM Guard, Guardrails AI, LiteLLM, Bifrost)
+4. Agent Evaluation & Reliability (DeepEval, Inspect AI, Promptfoo, Ragas, Arize Phoenix, MLflow)
+5. Data Lineage, Grounding & Privacy (OpenLineage, Marquez, Microsoft Presidio)
+6. Observability, Tracing & Audit (OpenTelemetry, OpenLLMetry, Langfuse, Helicone)
