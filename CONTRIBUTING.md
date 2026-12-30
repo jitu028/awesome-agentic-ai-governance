@@ -7,7 +7,7 @@ Thank you for helping grow **Awesome Agentic AI Governance**! Whether you are ad
 ### 1. Add a Tool, Standard, or Research Paper (`README.md`)
 - **Open-Source or Public Standard**: Prefer actively maintained open-source repositories, official regulatory/technical standards, or peer-reviewed research. Commercial-only landing pages without open tooling or public specifications will not be accepted.
 - **Format**: Add your entry in **alphabetical order** within the appropriate category using:
-  `- [Project Name](https://github.com/org/repo) — Concise, neutral 1-line description.`
+  `- [Project Name](https://github.com/org/repo) - Concise, neutral 1-line description.`
 - **One Resource per PR**: Please submit one resource per Pull Request (unless adding a clearly related new section).
 - **No Marketing Hype**: Keep descriptions factual and neutral (avoid "best", "world-class", "revolutionary").
 - **Verify Links**: Ensure the URL is live and resolves cleanly. Automated CI checks all links on every PR.

@@ -192,7 +192,7 @@ async function main() {
   for (const repo of selected) {
     const section = pickSection(repo, MODE);
     const desc = sanitizeDescription(repo.description);
-    const bullet = `- [${repo.name}](${repo.html_url}) — ${desc}`;
+    const bullet = `- [${repo.name}](${repo.html_url}) - ${desc}`;
     readme = insertAlphabetically(readme, section, bullet, repo.name);
     prRows.push(
       `| [${repo.full_name}](${repo.html_url}) | ⭐ ${repo.stargazers_count} | ${repo.license?.spdx_id || 'Open Source'} | ${section.replace('## ', '')} | ${desc} |`

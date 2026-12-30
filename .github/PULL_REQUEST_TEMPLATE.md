@@ -4,7 +4,7 @@ Please ensure your Pull Request meets the [Contribution Guidelines](CONTRIBUTING
 
 ### If adding a curated resource to `README.md`:
 - [ ] Entry is placed in **alphabetical order** under the appropriate section.
-- [ ] Format matches `- [Name](https://url) — Neutral 1-line description.`
+- [ ] Format matches `- [Name](https://url) - Neutral 1-line description.`
 - [ ] Resource is publicly accessible, actively maintained, and relevant to **Agentic AI Governance**.
 - [ ] Link has been verified and works without login walls.
 
