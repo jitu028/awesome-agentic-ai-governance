@@ -7,6 +7,10 @@
 - Contribution Guidelines: CONTRIBUTING.md
 - OPA Tool-Call Policy Blueprint: blueprints/opa-agent-tool-policy/policy.rego
 - Cedar MCP Authorization Blueprint: blueprints/cedar-mcp-authz/policy.cedar
+- Guardrails AI PII & Injection Blueprint: blueprints/guardrails-ai-pii/guardrail.py
+- OpenTelemetry Agent Audit Trail Blueprint: blueprints/otel-agent-audit/audit_tracer.py
+- Promptfoo Red-Team CI Blueprint: blueprints/promptfoo-agent-redteam/promptfooconfig.yaml
+- EU AI Act Annex IV Template: blueprints/eu-ai-act-annex-iv/annex-iv-template.md
 - Pre-Production Readiness Checklist: blueprints/agent-readiness-checklist/README.md
 - Coding Agent Guardrails (AGENTS.md): blueprints/agent-coding-guardrails/AGENTS.md
 
