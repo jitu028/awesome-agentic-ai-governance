@@ -3,8 +3,8 @@
 # 🛡️ Awesome Agentic AI Governance
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![GitHub Stars](https://img.shields.io/github/stars/jitu028/awesome-agentic-ai-governance?style=flat&color=gold)](https://github.com/jitu028/awesome-agentic-ai-governance/stargazers)
-[![GitHub Forks](https://img.shields.io/github/forks/jitu028/awesome-agentic-ai-governance?style=flat&color=blue)](https://github.com/jitu028/awesome-agentic-ai-governance/network/members)
+[![GitHub Stars](https://img.shields.io/github/stars/jitu028/awesome-agentic-ai-governance?style=flat&color=gold)](https://github.com/jitu028/awesome-agentic-ai-governance)
+[![GitHub Forks](https://img.shields.io/github/forks/jitu028/awesome-agentic-ai-governance?style=flat&color=blue)](https://github.com/jitu028/awesome-agentic-ai-governance/forks)
 [![GitHub Contributors](https://img.shields.io/github/contributors/jitu028/awesome-agentic-ai-governance?style=flat&color=brightgreen)](https://github.com/jitu028/awesome-agentic-ai-governance/graphs/contributors)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-lightgrey.svg)](LICENSE)
