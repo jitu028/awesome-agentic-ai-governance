@@ -109,7 +109,6 @@ cd awesome-agentic-ai-governance/blueprints
 - [Guardrails AI](https://github.com/guardrails-ai/guardrails) - Python framework for adding structural, type, and semantic validators to LLM inputs and outputs.
 - [LiteLLM](https://github.com/BerriAI/litellm) - Open-source AI gateway to call 100+ LLM APIs in OpenAI format with virtual keys, spend budgets, rate limits, and guardrails.
 - [LLM Guard](https://github.com/protectai/llm-guard) - Security toolkit for scanning prompts and responses for PII, toxicity, prompt injection, and sensitive data leakage.
-- [magpie](https://github.com/yetone/magpie) - Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code,...
 - [NVIDIA NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) - Programmable toolkit for adding topical, safety, and dialog rails to LLM-based conversational and agentic systems.
 - [ODAP Gateway](https://github.com/open-data-agent-platform/odap-gateway) - Checks delegated requests for read-only aggregates against the approved metric version and records the query outcome for offline verification.
 - [OpenViking](https://github.com/volcengine/OpenViking) - Context database for AI agents unifying agent memory, knowledge RAG, and skill governance.
@@ -118,13 +117,12 @@ cd awesome-agentic-ai-governance/blueprints
 ## Agent Evaluation & Reliability
 
 - [Arize Phoenix](https://github.com/Arize-ai/phoenix) - Open-source AI observability and evaluation platform for tracing, dataset curation, and LLM-as-a-judge scoring.
-- [bisheng](https://github.com/dataelement/bisheng) - BISHENG is an open-source enterprise Agent platform for building, deploying, and managing AI applications. It combines AI agents,...
 - [DeepEval](https://github.com/confident-ai/deepeval) - Open-source LLM evaluation framework for unit-testing RAG faithfulness, tool-use correctness, and agent trajectories.
 - [Future AGI](https://github.com/future-agi/future-agi) - End-to-end open-source platform for evaluating, simulating, and monitoring LLM and AI agent applications.
 - [iFixAi](https://github.com/ifixai-ai/iFixAi) - Independent auditing framework for AI agents, verifying behavior and reliability before production deployment.
 - [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai) - UK AI Safety Institute's open-source framework for evaluating model capabilities, agentic tasks, and safety benchmarks.
 - [MLflow](https://github.com/mlflow/mlflow) - Open-source AI engineering platform for versioning, evaluating, tracing, and governing agents, LLMs, and ML models.
-- [opik](https://github.com/comet-ml/opik) - Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated...
+- [Opik](https://github.com/comet-ml/opik) - Open-source platform for debugging, evaluating, and monitoring LLM applications, RAG systems, and agentic workflows with tracing and automated evaluations.
 - [Promptfoo](https://github.com/promptfoo/promptfoo) - CLI and library for testing prompts, RAG pipelines, and red-teaming agents in CI/CD.
 - [Ragas](https://github.com/vibrantlabsai/ragas) - Evaluation framework for measuring Retrieval-Augmented Generation (RAG) context precision, recall, and groundedness.
 - [TruLens](https://github.com/truera/trulens) - Evaluation and tracking library for measuring groundedness, relevance, and feedback functions across LLM apps.
@@ -144,7 +142,6 @@ cd awesome-agentic-ai-governance/blueprints
 - [Netdata](https://github.com/netdata/netdata) - Real-time full-stack observability across infrastructure, logs, traces, and AI SRE workloads.
 - [OpenLLMetry](https://github.com/traceloop/openllmetry) - OpenTelemetry-based instrumentation for tracing LLM calls, vector DBs, and multi-agent frameworks.
 - [OpenTelemetry](https://github.com/open-telemetry/opentelemetry-python) - Vendor-neutral observability standard for distributed tracing, metrics, and audit telemetry.
-- [sim](https://github.com/simstudioai/sim) - Translate company workflows into background agents. 280+ integrations, durable execution, and observability.
 
 ## Research, Taxonomies & Guides
 

@@ -27,3 +27,6 @@ fastrepl/anarlog
 pbakaus/impeccable
 koala73/worldmonitor
 BitterSecurity/Decepticon
+yetone/magpie
+dataelement/bisheng
+simstudioai/sim
