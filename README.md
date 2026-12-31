@@ -122,6 +122,7 @@ cd awesome-agentic-ai-governance/blueprints
 - [iFixAi](https://github.com/ifixai-ai/iFixAi) - Independent auditing framework for AI agents, verifying behavior and reliability before production deployment.
 - [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai) - UK AI Safety Institute's open-source framework for evaluating model capabilities, agentic tasks, and safety benchmarks.
 - [MLflow](https://github.com/mlflow/mlflow) - Open-source AI engineering platform for versioning, evaluating, tracing, and governing agents, LLMs, and ML models.
+- [Opik](https://github.com/comet-ml/opik) - Open-source platform for debugging, evaluating, and monitoring LLM applications, RAG systems, and agentic workflows with tracing and automated evaluations.
 - [Promptfoo](https://github.com/promptfoo/promptfoo) - CLI and library for testing prompts, RAG pipelines, and red-teaming agents in CI/CD.
 - [Ragas](https://github.com/vibrantlabsai/ragas) - Evaluation framework for measuring Retrieval-Augmented Generation (RAG) context precision, recall, and groundedness.
 - [TruLens](https://github.com/truera/trulens) - Evaluation and tracking library for measuring groundedness, relevance, and feedback functions across LLM apps.
