@@ -95,16 +95,45 @@ async function searchGitHub(query) {
   return data.items || [];
 }
 
-function sanitizeDescription(desc) {
-  const cleaned = (desc || 'Open-source tool for agentic AI systems.')
+function escapeRegExp(str) {
+  return str.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+function sanitizeDescription(desc, repoName = '') {
+  let cleaned = (desc || 'Open-source tool for agentic AI systems.')
     .replace(/\r?\n/g, ' ')
     .replace(/\s+/g, ' ')
     .replace(/[|]/g, '-')
     .trim();
-  if (cleaned.length <= 140) return cleaned;
-  const truncated = cleaned.slice(0, 137);
-  const lastSpace = truncated.lastIndexOf(' ');
-  return `${lastSpace > 80 ? truncated.slice(0, lastSpace) : truncated}...`;
+
+  // Strip leading item name to satisfy remark-lint:no-repeat-item-in-description
+  if (repoName) {
+    const namePattern = new RegExp(
+      `^${escapeRegExp(repoName)}(?:\\s+(?:is|are)\\b|\\s*[:—–-]\\s*|\\s*,\\s*|\\s+)`,
+      'i'
+    );
+    const stripped = cleaned.replace(namePattern, '').trim();
+    if (stripped) cleaned = stripped;
+  }
+
+  // Capitalize first letter if lowercase
+  if (/^[a-z]/.test(cleaned)) {
+    cleaned = cleaned[0].toUpperCase() + cleaned.slice(1);
+  }
+
+  if (cleaned.length > 140) {
+    const truncated = cleaned.slice(0, 137);
+    const lastSpace = truncated.lastIndexOf(' ');
+    const base = (lastSpace > 80 ? truncated.slice(0, lastSpace) : truncated).replace(/[,;:\s.]+$/, '');
+    cleaned = `${base}...`;
+  }
+
+  // Ensure description ends with proper punctuation for remark-lint:awesome-list-item
+  if (!/[.!?]$/.test(cleaned)) {
+    cleaned = `${cleaned}.`;
+  }
+
+  return cleaned;
 }
 
 function insertAlphabetically(readme, sectionHeading, bulletLine, displayName) {
@@ -191,7 +220,7 @@ async function main() {
   const prRows = [];
   for (const repo of selected) {
     const section = pickSection(repo, MODE);
-    const desc = sanitizeDescription(repo.description);
+    const desc = sanitizeDescription(repo.description, repo.name);
     const bullet = `- [${repo.name}](${repo.html_url}) - ${desc}`;
     readme = insertAlphabetically(readme, section, bullet, repo.name);
     prRows.push(

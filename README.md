@@ -92,6 +92,7 @@ cd awesome-agentic-ai-governance/blueprints
 
 - [Cedar Policy](https://github.com/cedar-policy/cedar) - Expressive, fast, and analyzable policy-as-code language (originally by AWS) for fine-grained authorization of agent tool calls.
 - [Composio](https://github.com/ComposioHQ/composio) - Integration layer for AI agents with managed authentication, scoped toolkits, and sandboxed execution.
+- [failproofai](https://github.com/FailproofAI/failproofai) - Observability and enforcement for AI agent harnesses. Capture every run and runtime reliability with policy enforcement.
 - [Infisical](https://github.com/Infisical/infisical) - Open-source platform for securing secrets, certificates, machine identities, and AI agent credentials.
 - [OpenFGA](https://github.com/openfga/openfga) - High-performance relationship-based authorization (Zanzibar-inspired) for modeling user, tenant, and agent permissions.
 - [Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa) - General-purpose policy engine (`Rego`) for enforcing unified authorization and compliance rules across Kubernetes, APIs, and AI gateways.
@@ -119,12 +120,14 @@ cd awesome-agentic-ai-governance/blueprints
 - [Arize Phoenix](https://github.com/Arize-ai/phoenix) - Open-source AI observability and evaluation platform for tracing, dataset curation, and LLM-as-a-judge scoring.
 - [DeepEval](https://github.com/confident-ai/deepeval) - Open-source LLM evaluation framework for unit-testing RAG faithfulness, tool-use correctness, and agent trajectories.
 - [Future AGI](https://github.com/future-agi/future-agi) - End-to-end open-source platform for evaluating, simulating, and monitoring LLM and AI agent applications.
+- [giskard-oss](https://github.com/Giskard-AI/giskard-oss) - 🐢 Open-Source Evaluation & Testing library for LLM Agents.
 - [iFixAi](https://github.com/ifixai-ai/iFixAi) - Independent auditing framework for AI agents, verifying behavior and reliability before production deployment.
 - [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai) - UK AI Safety Institute's open-source framework for evaluating model capabilities, agentic tasks, and safety benchmarks.
 - [MLflow](https://github.com/mlflow/mlflow) - Open-source AI engineering platform for versioning, evaluating, tracing, and governing agents, LLMs, and ML models.
 - [Opik](https://github.com/comet-ml/opik) - Open-source platform for debugging, evaluating, and monitoring LLM applications, RAG systems, and agentic workflows with tracing and automated evaluations.
 - [Promptfoo](https://github.com/promptfoo/promptfoo) - CLI and library for testing prompts, RAG pipelines, and red-teaming agents in CI/CD.
 - [Ragas](https://github.com/vibrantlabsai/ragas) - Evaluation framework for measuring Retrieval-Augmented Generation (RAG) context precision, recall, and groundedness.
+- [SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) - Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks,...
 - [TruLens](https://github.com/truera/trulens) - Evaluation and tracking library for measuring groundedness, relevance, and feedback functions across LLM apps.
 
 ## Data Lineage, Grounding & Privacy
@@ -142,6 +145,7 @@ cd awesome-agentic-ai-governance/blueprints
 - [Netdata](https://github.com/netdata/netdata) - Real-time full-stack observability across infrastructure, logs, traces, and AI SRE workloads.
 - [OpenLLMetry](https://github.com/traceloop/openllmetry) - OpenTelemetry-based instrumentation for tracing LLM calls, vector DBs, and multi-agent frameworks.
 - [OpenTelemetry](https://github.com/open-telemetry/opentelemetry-python) - Vendor-neutral observability standard for distributed tracing, metrics, and audit telemetry.
+- [signoz](https://github.com/SigNoz/signoz) - An open-source, OpenTelemetry-native observability platform for your team and their AI agents. Get logs, metrics, and traces...
 
 ## Research, Taxonomies & Guides
 
