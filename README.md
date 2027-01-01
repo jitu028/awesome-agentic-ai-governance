@@ -120,7 +120,7 @@ cd awesome-agentic-ai-governance/blueprints
 - [Arize Phoenix](https://github.com/Arize-ai/phoenix) - Open-source AI observability and evaluation platform for tracing, dataset curation, and LLM-as-a-judge scoring.
 - [DeepEval](https://github.com/confident-ai/deepeval) - Open-source LLM evaluation framework for unit-testing RAG faithfulness, tool-use correctness, and agent trajectories.
 - [Future AGI](https://github.com/future-agi/future-agi) - End-to-end open-source platform for evaluating, simulating, and monitoring LLM and AI agent applications.
-- [giskard-oss](https://github.com/Giskard-AI/giskard-oss) - 🐢 Open-Source Evaluation & Testing library for LLM Agents
+- [giskard-oss](https://github.com/Giskard-AI/giskard-oss) - 🐢 Open-Source Evaluation & Testing library for LLM Agents.
 - [iFixAi](https://github.com/ifixai-ai/iFixAi) - Independent auditing framework for AI agents, verifying behavior and reliability before production deployment.
 - [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai) - UK AI Safety Institute's open-source framework for evaluating model capabilities, agentic tasks, and safety benchmarks.
 - [MLflow](https://github.com/mlflow/mlflow) - Open-source AI engineering platform for versioning, evaluating, tracing, and governing agents, LLMs, and ML models.
@@ -145,7 +145,7 @@ cd awesome-agentic-ai-governance/blueprints
 - [Netdata](https://github.com/netdata/netdata) - Real-time full-stack observability across infrastructure, logs, traces, and AI SRE workloads.
 - [OpenLLMetry](https://github.com/traceloop/openllmetry) - OpenTelemetry-based instrumentation for tracing LLM calls, vector DBs, and multi-agent frameworks.
 - [OpenTelemetry](https://github.com/open-telemetry/opentelemetry-python) - Vendor-neutral observability standard for distributed tracing, metrics, and audit telemetry.
-- [signoz](https://github.com/SigNoz/signoz) - SigNoz is an open-source, OpenTelemetry-native observability platform for your team and their AI agents. Get logs, metrics, and traces...
+- [signoz](https://github.com/SigNoz/signoz) - An open-source, OpenTelemetry-native observability platform for your team and their AI agents. Get logs, metrics, and traces...
 
 ## Research, Taxonomies & Guides
 
