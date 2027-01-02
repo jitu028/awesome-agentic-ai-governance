@@ -102,6 +102,7 @@ cd awesome-agentic-ai-governance/blueprints
 
 ## Runtime Guardrails & Governance SDKs
 
+- [atmosphere](https://github.com/Atmosphere/atmosphere) - Portable AI agent runtime for the JVM. One @Agent class runs on Spring AI, LangChain4j, Anthropic, or 9 more behind one SPI. Token...
 - [Bifrost](https://github.com/maximhq/bifrost) - High-performance open-source LLM, MCP, and agent gateway with centralized routing, governance, and access controls.
 - [Bytebase](https://github.com/bytebase/bytebase) - Database governance built for humans and AI agents, controlling schema changes, SQL reviews, and data access.
 - [Claude-Mem](https://github.com/thedotmack/claude-mem) - Persistent session memory and context governance layer capturing and compressing agent actions across sessions.
@@ -118,6 +119,7 @@ cd awesome-agentic-ai-governance/blueprints
 ## Agent Evaluation & Reliability
 
 - [Arize Phoenix](https://github.com/Arize-ai/phoenix) - Open-source AI observability and evaluation platform for tracing, dataset curation, and LLM-as-a-judge scoring.
+- [comet](https://github.com/rpamis/comet) - Agent skill harness for turning ideas into evaluated workflows.
 - [DeepEval](https://github.com/confident-ai/deepeval) - Open-source LLM evaluation framework for unit-testing RAG faithfulness, tool-use correctness, and agent trajectories.
 - [Future AGI](https://github.com/future-agi/future-agi) - End-to-end open-source platform for evaluating, simulating, and monitoring LLM and AI agent applications.
 - [giskard-oss](https://github.com/Giskard-AI/giskard-oss) - 🐢 Open-Source Evaluation & Testing library for LLM Agents.
@@ -127,6 +129,7 @@ cd awesome-agentic-ai-governance/blueprints
 - [Opik](https://github.com/comet-ml/opik) - Open-source platform for debugging, evaluating, and monitoring LLM applications, RAG systems, and agentic workflows with tracing and automated evaluations.
 - [Promptfoo](https://github.com/promptfoo/promptfoo) - CLI and library for testing prompts, RAG pipelines, and red-teaming agents in CI/CD.
 - [Ragas](https://github.com/vibrantlabsai/ragas) - Evaluation framework for measuring Retrieval-Augmented Generation (RAG) context precision, recall, and groundedness.
+- [rocketride-server](https://github.com/rocketride-org/rocketride-server) - RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents...
 - [SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) - Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks,...
 - [TruLens](https://github.com/truera/trulens) - Evaluation and tracking library for measuring groundedness, relevance, and feedback functions across LLM apps.
 
@@ -138,6 +141,7 @@ cd awesome-agentic-ai-governance/blueprints
 
 ## Observability, Tracing & Audit
 
+- [cpamp](https://github.com/cpamp-hq/cpamp) - Self-hosted AI gateway observability, token cost analytics, and operations control plane for CPA / CLIProxyAPI v8 — SQLite request...
 - [Helicone](https://github.com/Helicone/helicone) - Open-source LLM observability gateway for request logging, latency tracking, caching, and cost attribution.
 - [Langfuse](https://github.com/langfuse/langfuse) - Open-source LLM engineering platform for agent traces, prompt management, cost analytics, and evaluation datasets.
 - [LeanCTX](https://github.com/yvgude/lean-ctx) - Context gateway for AI systems to select task-relevant context, apply controls, and inspect retrieval.
